@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/seongmin/.claude/skills/gstack/**)",
+      "Bash(~/.bun/bin/bun --version)",
+      "Bash(./setup)",
+      "Bash(export PATH=\"$HOME/.bun/bin:$PATH\")",
+      "Bash(./setup --team)",
+      "Bash(~/.claude/skills/gstack/bin/gstack-team-init required:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
